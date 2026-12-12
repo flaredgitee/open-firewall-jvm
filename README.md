@@ -1,5 +1,11 @@
 # OpenFirewall
 
+> [!WARNING]
+> **本仓库已归档并转为只读，不再维护**：
+> 这是 OpenFirewall 的 Kotlin/JVM 实现，最终发布版本为 **v0.1.2**。
+> 后续开发已迁移至 Go 实现：
+> **https://github.com/flaredgitee/open-firewall**
+
 OpenFirewall 是一个极简 CLI，用于根据本机公网 IP 动态刷新腾讯云 Lighthouse 实例的防火墙规则。工具一次只执行一次：你的外层调度器（例如
 `watch`、`cron`、systemd timer）负责循环调度，它负责解析配置、获取公网 IP、比对与 Lighthouse 当前规则的差异，并在需要时提交更新。
 
